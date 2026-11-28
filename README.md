@@ -46,6 +46,7 @@ behave
 - Validacion de mensaje de error en Login con credenciales invalidas 
 - Validacion pagina Inventory
 - Agregar productos al carrito y validar su contenido
+- Validacion flujo basico a checkout page 
 ### Pruebas API
 - Obtener usuario
 - Crear usuario
@@ -59,11 +60,13 @@ behave
 ├── pages/
 │ ├── login_page.py
 | ├── inventory_page.py
-│ └── cart_page.py
+│ |── cart_page.py
+| └── checkout_page.py
 ├── tests/
 │ ├── test_login.py
 | ├── test_inventory.py
 │ ├── test_cart.py
+| ├── test_checkout.py
 │ └── test_api.py
 ├── utils/
 │ ├── logger.py
