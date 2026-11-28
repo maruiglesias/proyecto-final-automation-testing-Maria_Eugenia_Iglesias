@@ -11,7 +11,7 @@ def test_login(driver,data):
         login_page = LoginPage(driver)
 
         #driver.get("https://www.saucedemo.com/")
-        login_page.abrir_pagina(driver)
+        login_page.abrir_pagina()
         logger.info("Pagina abierta correctamente")
 
         login_page.login(data["usuario"],data["password"])
